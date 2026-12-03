@@ -18,5 +18,5 @@ Este programa se ejecuta en la placa Arduino y gestiona la lectura de dos entrad
   - `PEDIR`: Envia de inmediato el estado actual de todas las E/S.
 - **`enviar_estado()`**: Transmite por USB la trama `S:e1,e2,l1,l2` con valores `1` o `0` segun el estado actual de cada canal
 
-![Esquematico del circuito](arduino/Esquema.png)
-![Esquematico del circuito](arduino/Esquematico.png)
+![Esquematico del circuito](Esquema.png)
+![Esquematico del circuito](Esquematico.png)
