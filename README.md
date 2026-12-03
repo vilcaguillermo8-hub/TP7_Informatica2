@@ -17,13 +17,15 @@ Este proyecto corresponde al Trabajo Practico N.º 7 de Informatica II. Consiste
 - Esquemático del circuito utilizado para las conexiones.
 - Este archivo `README.md` con la introduccion al proyecto
 
-
+```text
 TP7_informatica2/
 ├── README.md
 ├── arduino/
-│   └── tp7_io_arduino/
-│       └── tp7_io_arduino.ino
-│       └── esquematico_tp7.png
+│   ├── README.md
+│   └── arduino.ino
+│   └── Esquematico.png
+│   └── Esquema.png
 ├── processing/
-│   └── tp7_io_processing/
-│       └── tp7_io_processing.pde
+    ├── README.md
+    └──processing.pde
+```
