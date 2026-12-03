@@ -17,6 +17,7 @@ Este proyecto corresponde al Trabajo Practico N.º 7 de Informatica II. Consiste
 - Esquemático del circuito utilizado para las conexiones.
 - Este archivo `README.md` con la introduccion al proyecto
 
+
 TP7_informatica2/
 ├── README.md
 ├── arduino/
